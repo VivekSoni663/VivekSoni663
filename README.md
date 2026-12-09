@@ -43,6 +43,22 @@ Also: [til](https://github.com/VivekSoni663/til), my running learning log.
 
 ---
 
+## 🆕 Recently updated
+
+<!-- RECENT-REPOS:START -->
+| Repository | What it is | Last updated |
+|---|---|---|
+| [llm-status-report-generator](https://github.com/VivekSoni663/llm-status-report-generator) | Generate weekly status reports from raw updates using an LLM API | 2026-12-09 |
+| [llm-cost-calculator](https://github.com/VivekSoni663/llm-cost-calculator) | Estimate monthly cost and request capacity for LLM-backed features | 2026-12-09 |
+| [eval-starter-kit](https://github.com/VivekSoni663/eval-starter-kit) | Dependency-free starter kit for LLM evals: test sets, scoring, regression tracking | 2026-12-09 |
+| [ai-program-management-playbook](https://github.com/VivekSoni663/ai-program-management-playbook) | Running AI/ML programs: lifecycle, evals-based go/no-go, rollbacks, dependencies | 2026-12-09 |
+| [ai-glossary-for-tpms](https://github.com/VivekSoni663/ai-glossary-for-tpms) | Plain-language AI/ML glossary for technical program managers | 2026-12-09 |
+<!-- RECENT-REPOS:END -->
+
+*Updated automatically every week.*
+
+---
+
 ## 🧰 Background
 
 - **Now:** Director, Program and Project Management: cloud infrastructure and enterprise-scale migrations
@@ -66,5 +82,3 @@ Also: [til](https://github.com/VivekSoni663/til), my running learning log.
 ---
 
 <sub>Views are my own. Everything here is generic and anonymized; nothing is confidential employer material.</sub>
-
-<!-- profile README -->
