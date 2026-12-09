@@ -41,6 +41,8 @@ I turn complex, cross-team technology work into reliable delivery: cloud migrati
 
 Also: [til](https://github.com/VivekSoni663/til), my running learning log.
 
+🗺️ **Roadmap:** see what I'm exploring, learning, building, writing and shipping on my [public roadmap board](https://github.com/users/VivekSoni663/projects/1).
+
 ---
 
 ## 🆕 Recently updated
